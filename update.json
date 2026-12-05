@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.7.0/InstaBulkPro.exe",
-  "sha256": "abb8a49f6445308a573db7744e0df388f61f41635cccc5ce07dd227f47e69bfe",
-  "notes": "Initial public release: winter theme, bulk downloads, Premiere-compatible MP4 and update support."
+  "version": "1.8.0",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.8.0/InstaBulkPro.exe",
+  "sha256": "069055d84f6621f78b48a663a31eb1e0ea99df63455466a4af807117341605c3",
+  "notes": "Smart Download Manager with Pause/Resume and per-video Retry, Premiere 30/60 FPS and 9:16 editing presets, Smart Duplicate Detection, Auto-Retry and restart recovery."
 }
