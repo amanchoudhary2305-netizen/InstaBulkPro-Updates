@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.8.0/InstaBulkPro.exe",
-  "sha256": "069055d84f6621f78b48a663a31eb1e0ea99df63455466a4af807117341605c3",
-  "notes": "Smart Download Manager with Pause/Resume and per-video Retry, Premiere 30/60 FPS and 9:16 editing presets, Smart Duplicate Detection, Auto-Retry and restart recovery."
+  "version": "1.9.0",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.0/InstaBulkPro.exe",
+  "sha256": "b4f573e3b857a2c894b35af6afe1e64371ce2bbccd7b73db8b9db08a1caa4fb2",
+  "notes": "Christmas Edition: festive red/green/gold theme, animated Santa badge, gentle snowfall, theme switching (Christmas/Winter/Classic), festive intros; preserves bulk downloads, Premiere MP4, smart duplicates, recovery, and GitHub updater."
 }
