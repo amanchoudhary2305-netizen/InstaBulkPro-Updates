@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.0/InstaBulkPro.exe",
-  "sha256": "b4f573e3b857a2c894b35af6afe1e64371ce2bbccd7b73db8b9db08a1caa4fb2",
-  "notes": "Christmas Edition: festive red/green/gold theme, animated Santa badge, gentle snowfall, theme switching (Christmas/Winter/Classic), festive intros; preserves bulk downloads, Premiere MP4, smart duplicates, recovery, and GitHub updater."
+  "version": "1.9.1",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.1/InstaBulkPro.exe",
+  "sha256": "b8d29c3a58f7f33cd0cd745fe3249c2514784e0f7e49013b7d9d12190371eda9",
+  "notes": "Reel completeness hotfix: missing-fragment abort, stronger retries, duration checks, safe incomplete-file isolation and improved engine setup. Christmas Edition features retained."
 }
