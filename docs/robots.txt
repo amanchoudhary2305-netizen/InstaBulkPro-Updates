@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amanchoudhary2305-netizen.github.io/InstaBulkPro-Updates/sitemap.xml
