@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.1/InstaBulkPro.exe",
-  "sha256": "b8d29c3a58f7f33cd0cd745fe3249c2514784e0f7e49013b7d9d12190371eda9",
-  "notes": "Reel completeness hotfix: missing-fragment abort, stronger retries, duration checks, safe incomplete-file isolation and improved engine setup. Christmas Edition features retained."
+  "version": "1.9.3",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.3/InstaBulkPro.exe",
+  "sha256": "8af052c5d0c24a5de64b2dbabad76443b67def6ab307ea43597464efc0ccbdcc",
+  "notes": "YouTube and Instagram downloads in one app; fixed YouTube final-file detection after merging. Normal YouTube videos, Shorts, mixed bulk, Premiere conversion, Instagram Reels, duplicate detection and auto-recovery tested. Christmas/Winter/Classic themes and existing features retained."
 }
