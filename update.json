@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.3/InstaBulkPro.exe",
-  "sha256": "8af052c5d0c24a5de64b2dbabad76443b67def6ab307ea43597464efc0ccbdcc",
-  "notes": "YouTube and Instagram downloads in one app; fixed YouTube final-file detection after merging. Normal YouTube videos, Shorts, mixed bulk, Premiere conversion, Instagram Reels, duplicate detection and auto-recovery tested. Christmas/Winter/Classic themes and existing features retained."
+  "version": "1.9.10",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.10/InstaBulkPro.exe",
+  "sha256": "25d40cc614f862d26d4be2aca08ddeab2451539443f5c34d61858a2434e29569",
+  "notes": "Stable: removed experimental Snapchat downloads; Instagram, YouTube and TikTok/TikWM, Premiere MP4, bulk queue, duplicates, recovery, themes and secure updater preserved."
 }
