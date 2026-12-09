@@ -1,6 +1,6 @@
 {
-  "version": "1.9.12",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.12/InstaBulkPro.exe",
-  "sha256": "587bbebd20533fc1a5d099e05ab683b84415b3551156b30b1fa034a9eccf8fb1",
-  "notes": "Contact Us with screenshot drag/drop, clipboard paste, browse, preview, copy and save; Gmail draft with manual attachment. Existing download features retained."
+  "version": "1.9.13",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.13/InstaBulkPro.exe",
+  "sha256": "4c4d72e60b3dd5b5e3a4a88ceac5d187afa027c95832671087751dcbec4d2464",
+  "notes": "Failed links retained; copy individual or all failed links; Clear Successful preserves failures; pasted links stay until manually removed and restore after restart."
 }
