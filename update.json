@@ -1,6 +1,6 @@
 {
-  "version": "1.9.13",
-  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.13/InstaBulkPro.exe",
-  "sha256": "4c4d72e60b3dd5b5e3a4a88ceac5d187afa027c95832671087751dcbec4d2464",
-  "notes": "Failed links retained; copy individual or all failed links; Clear Successful preserves failures; pasted links stay until manually removed and restore after restart."
+  "version": "1.9.15",
+  "url": "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.15/InstaBulkPro.exe",
+  "sha256": "4ac97db236846b47c0971fb278c8c984735c62d8594d78f2fefeff8a91669b47",
+  "notes": "Doomsday theme and approved Creator Pulse startup logo, green energy animation, replay and motion controls; existing link retention, downloads and Contact Us retained."
 }
