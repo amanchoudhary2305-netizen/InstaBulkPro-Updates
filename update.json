@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.31",
-    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.31/InstaBulkPro.exe",
-    "sha256":  "55f227dd3c74c20c5b38ea4d22ed3a3ad486150801fe0c4d00971d3d18a6da52",
-    "notes":  "Removed the Avengers countdown timer and its dedicated banner artwork/effects. All other app features and the Doomsday theme are retained."
+    "version":  "1.9.32",
+    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.32/InstaBulkPro.exe",
+    "sha256":  "628d66044a6b36613ab6eb0b72e103c89bc4738aa90f398ca8d6dab1c5400f3c",
+    "notes":  "Speed improvements: configurable concurrent HLS/DASH fragments (default 4), no queue-item delay on new installs. Existing saved preferences and other app features retained. Actual speed depends on stream format, network and platform limits."
 }
