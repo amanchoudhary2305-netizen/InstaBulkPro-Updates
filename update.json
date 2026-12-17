@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.30",
-    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.30/InstaBulkPro.exe",
-    "sha256":  "b6e0fe7cbe5b749c0a052801d68c5cd1f551c60762b9e1b7f684d28c8af529d7",
-    "notes":  "Reference-matched Avengers Doomsday countdown banner with moving clouds, green energy sweep and lightning effects. Pinterest and Snapchat remain removed; Instagram, YouTube, TikTok and Facebook remain supported. Windows runtime testing for this visual update is deferred."
+    "version":  "1.9.31",
+    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.31/InstaBulkPro.exe",
+    "sha256":  "55f227dd3c74c20c5b38ea4d22ed3a3ad486150801fe0c4d00971d3d18a6da52",
+    "notes":  "Removed the Avengers countdown timer and its dedicated banner artwork/effects. All other app features and the Doomsday theme are retained."
 }
