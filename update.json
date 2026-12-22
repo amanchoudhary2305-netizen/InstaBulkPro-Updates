@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.32",
-    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.32/InstaBulkPro.exe",
-    "sha256":  "628d66044a6b36613ab6eb0b72e103c89bc4738aa90f398ca8d6dab1c5400f3c",
-    "notes":  "Speed improvements: configurable concurrent HLS/DASH fragments (default 4), no queue-item delay on new installs. Existing saved preferences and other app features retained. Actual speed depends on stream format, network and platform limits."
+    "version":  "1.9.37",
+    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.37/InstaBulkPro.exe",
+    "sha256":  "f33f49b67829900ae4328d632e1b6926616107e67848d1097db32a4623d916d3",
+    "notes":  "Smart Link Pre-Check now performs unauthenticated public-page checks and distinguishes Available, Login Required, Unavailable, Blocked, Unknown, Duplicate and Unsupported. No browser cookies are sent and access restrictions are not bypassed. Live platform and Windows GUI tests remain pending."
 }
