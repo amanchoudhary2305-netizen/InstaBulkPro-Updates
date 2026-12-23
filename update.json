@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.37",
-    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.37/InstaBulkPro.exe",
-    "sha256":  "f33f49b67829900ae4328d632e1b6926616107e67848d1097db32a4623d916d3",
-    "notes":  "Smart Link Pre-Check now performs unauthenticated public-page checks and distinguishes Available, Login Required, Unavailable, Blocked, Unknown, Duplicate and Unsupported. No browser cookies are sent and access restrictions are not bypassed. Live platform and Windows GUI tests remain pending."
+    "version":  "1.9.38",
+    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.38/InstaBulkPro.exe",
+    "sha256":  "dd7b281290e83201459b182588418a0582ddc3746c71f9d4a39db43ee70c7665",
+    "notes":  "Faster Premiere conversion: compatible H.264 video is remuxed without video re-encoding; NVIDIA NVENC is used when supported, with optimized CPU fallback. Custom FPS and 9:16 presets still require full re-encoding. Windows GPU and Premiere Pro smoke tests remain pending."
 }
