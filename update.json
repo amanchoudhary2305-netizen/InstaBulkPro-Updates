@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.39",
-    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.39/InstaBulkPro.exe",
-    "sha256":  "f656cf6af87a266f6d9c53b60b9a53634775713b70114cc195e3f31941d4a477",
-    "notes":  "Christmas is now the only interface theme; the Doomsday, Winter and Classic theme choices are removed. The sidebar app logo and Instagram Smart Link Pre-Check use the supplied monkey image in place of the old download-arrow/Santa-hat mark. Existing downloading, queue, Pre-check logic, output folders, Premiere conversion, updater and Contact Us features are retained. Windows GUI and target-PC smoke tests remain pending."
+    "version":  "1.9.40",
+    "url":  "https://github.com/amanchoudhary2305-netizen/InstaBulkPro-Updates/releases/download/v1.9.40/InstaBulkPro.exe",
+    "sha256":  "16d577b0b0f64a39e11b2b79a5ec921c6453d0c459c1a774dc100a18d7795e6c",
+    "notes":  "New Year 2027 theme: midnight-blue, champagne-gold and electric-blue styling. App startup intro now shows animated fireworks/crackers with HAPPY NEW YEAR and WELCOME TO 2027. Existing monkey logo, downloads, queue, Smart Link Pre-Check, output folders, Premiere conversion, updater and Contact Us workflows are retained. Reduced-motion preference shows a static fireworks burst. Target-PC Windows GUI and live platform tests remain pending."
 }
